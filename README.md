@@ -1,6 +1,6 @@
-# Xiaomi Mi WiFi USB Adapter (MT7601U) — Windows 11 fix
+# Xiaomi Mi WiFi USB Adapter — "MI WLAN Adapter" (MT7601U) — Windows 11 fix
 
-Fix for the **Xiaomi Mi WiFi USB adapter** (`USB\VID_2717&PID_4106`, "MI WLAN Adapter", MediaTek MT7601U, 802.11n) showing **Code 28 / Code 39** on Windows 11, where the official Xiaomi 2014 driver cannot load because its signature was revoked by Microsoft.
+Fix for the **Xiaomi Mi WiFi USB adapter** — shown in Windows as **"MI WLAN Adapter"** (after driver install: **"Xiaomi 802.11n USB Wireless Adapter"**) — `USB\VID_2717&PID_4106`, MediaTek MT7601U, 802.11n, showing **Code 28 / Code 39** on Windows 11, where the official Xiaomi 2014 driver cannot load because its signature was revoked by Microsoft.
 
 The fix binds the **Microsoft-signed inbox MT7601 driver** (`netr28ux.inf`, 5.01.22.0) that is already present in the Windows driver store — no security weakening, no test signing, no Secure Boot changes, no third-party downloads.
 
@@ -8,6 +8,7 @@ The fix binds the **Microsoft-signed inbox MT7601 driver** (`netr28ux.inf`, 5.01
 
 | | |
 |---|---|
+| Device name (no driver / Xiaomi driver) | **MI WLAN Adapter** / **Xiaomi 802.11n USB Wireless Adapter** |
 | Hardware ID | `USB\VID_2717&PID_4106` (rev `0000`) |
 | Chipset | MediaTek MT7601U (802.11n) |
 | Fresh install | Code 28 — "The drivers for this device are not installed" |

@@ -1,6 +1,6 @@
 # Technical notes and evidence
 
-Device: `USB\VID_2717&PID_4106\1.0` — "MI WLAN Adapter" / Xiaomi Mi WiFi USB adapter, MediaTek MT7601U (802.11n).
+Device: `USB\VID_2717&PID_4106\1.0` — **"MI WLAN Adapter"** (also listed as "Xiaomi 802.11n USB Wireless Adapter"), Xiaomi Mi WiFi USB adapter, MediaTek MT7601U (802.11n).
 Test machine: Windows 11 Pro 10.0.26300 x64, VBS on, Code Integrity policy enforced, Secure Boot on, vulnerable-driver blocklist enabled.
 
 ## Why the vendor driver fails
